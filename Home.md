@@ -2,6 +2,8 @@
 
 For engineers seeking a fast, memory-efficient database, Rapto provides transposition-heuristic storage, low memory footprint and high-performance querying.
 
+**Rapto** is a key-value database with an in-memory management system optimized for efficiency. Disk persistence is configurable and automatically compressed using the LZ4 algorithm. Primarily developed in Zig, Rapto aims to ensure computational performance and minimize RAM resource usage.
+
 ### Features
 
 * **Storage** with Transposition Heuristic hierarchy and priority management.
@@ -15,7 +17,8 @@ Rapto is designed for high-performance scenarios such as real-time monitoring, e
 
 ### Contacts and license
 
-Main contact: Andrea Vaccaro [vaccaro.andrea45@gmail.com] <br>
-Contacts are available on .mailmap file of repository. <br>
-Rapto software is licensed under the BSD-3-Clause license.
+Main contact: Andrea Vaccaro [vaccaro.andrea45@gmail.com]
+
+Contacts are available on `.mailmap` file of repository. <br>
+Rapto software is licensed under the [BSD-3-Clause](https://github.com/raptodb/rapto/blob/unstable/LICENSE.md) license.
 
