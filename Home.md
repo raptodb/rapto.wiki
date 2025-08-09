@@ -17,7 +17,7 @@ Rapto is designed for high-performance scenarios such as real-time monitoring, e
 
 ### Contacts and license
 
-Main contact: Andrea Vaccaro [vaccaro.andrea45@gmail.com]
+Main contact: **Andrea Vaccaro** [vaccaro.andrea45@gmail.com]
 
 Contacts are available on `.mailmap` file of repository. <br>
 Rapto software is licensed under the [BSD-3-Clause](https://github.com/raptodb/rapto/blob/unstable/LICENSE.md) license.
