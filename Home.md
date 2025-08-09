@@ -1,8 +1,7 @@
 # The Rapto database
 
 Rapto is a key-value database with an in-memory management system optimized for efficiency. Disk persistence is configurable and automatically compressed using the LZ4 algorithm. Primarily developed in Zig, Rapto aims to ensure computational performance and minimize RAM resource usage. <br>
-Supports fundamental data types such as 64-bit `integer` and `decimal`, and `string` with a maximum size of 2^32 for text or serialized complex values. <br>
-The choice of these simple types offers both flexibility and high performance.
+Supports fundamental data types such as 64-bit `integer` and `decimal`, and `string` with a maximum size of 2^32 for text or serialized complex values. The choice of these simple types offers both flexibility and high performance.
 
 ## Storage Structure and Applications
 What distinguishes Rapto is the Transposition Heuristic structure, which manages data with hierarchical priority and optimizes memory usage for different workloads. <br>
