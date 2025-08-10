@@ -1,10 +1,10 @@
 ### Table of content
 * [Rapto Wiki](https://github.com/raptodb/rapto/wiki)
 * Overview
-  * [Keys, data types and serialization](https://github.com/raptodb/rapto/wiki/Keys-data-types-and-serialization)
+  * [Keys, data types and metadata](https://github.com/raptodb/rapto/wiki/Keys,-data-types-and-metadata)
   * [Storage structure and applications](https://github.com/raptodb/rapto/wiki/Storage-structure-and-applications)
   * [Architecture and concurrency](https://github.com/raptodb/rapto/wiki/Architecture-and-concurrency)
-  * [Persistence and compression](https://github.com/raptodb/rapto/wiki/Persistence-and-compression)
+  * [Serialization, compression and persistence](https://github.com/raptodb/rapto/wiki/Serialization,-compression-and-persistence)
   * [Memory monitoring and tracking system](https://github.com/raptodb/rapto/wiki/Memory-monitoring-and-tracking-system)
   * [Snapshot saving system](https://github.com/raptodb/rapto/wiki/Snapshot-saving-system)
   * [Security and criptography](https://github.com/raptodb/rapto/wiki/Security-and-cryptography)
