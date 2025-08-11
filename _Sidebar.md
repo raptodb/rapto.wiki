@@ -1,7 +1,7 @@
 ### Table of content
 * [Rapto Wiki](https://github.com/raptodb/rapto/wiki)
 * Overview
-  * [Object, an interface of key-value](https://github.com/raptodb/rapto/wiki/Object,-interface-of-key‐value)
+  * [Rapto object](https://github.com/raptodb/rapto/wiki/Rapto-object)
   * [Storage structure and applications](https://github.com/raptodb/rapto/wiki/Storage-structure-and-applications)
   * [Architecture and concurrency](https://github.com/raptodb/rapto/wiki/Architecture-and-concurrency)
   * [Serialization, compression and persistence](https://github.com/raptodb/rapto/wiki/Serialization,-compression-and-persistence)
