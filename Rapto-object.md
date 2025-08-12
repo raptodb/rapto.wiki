@@ -13,7 +13,7 @@ Rapto works with three fundamental field types: `integer`, `decimal`, and `strin
 |:-----------------|:---------------------------:|:------------------------------:|
 | `integer`        | 64-bit signed int           | -2^63 to 2^63-1                |
 | `decimal`        | 64-bit floating point       | IEEE-754 FP64 limits           |
-| `string`         | Array of 8-bit unsigned int | Max len of 2^64, approx. 4 GiB |
+| `string`         | Array of 8-bit unsigned int | Max len of 2^32, approx. 4 GiB |
 
 ## Metadata
 The metadata associated with the key are the fundamental `last-access` and `access-times`. <br>
