@@ -4,8 +4,8 @@ Keys are considered the unique ID of a value and are interpreted as any ASCII st
 ## Data types
 Rapto works with three fundamental data types: `integer`, `decimal`, and `string`. <ins>They are restricted for efficiency, generalization, and minimalist reasons.</ins>
 
-`Integer` and `decimal` were chosen for reasons of computational performance and query response speed. <br>
-`String` instead is used for ASCII strings or more complex data to serialize.
+`integer` and `decimal` were chosen for reasons of computational performance and query response speed. <br>
+`string` instead is used for ASCII strings or more complex data to serialize.
 
 | Rapto field type |          Data type          |           Size limit           |
 |:-----------------|:---------------------------:|:------------------------------:|
