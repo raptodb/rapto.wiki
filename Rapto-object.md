@@ -1,5 +1,7 @@
-## Keys
-Keys are considered the unique ID of a value and are interpreted as any ASCII string with a maximum length of 255. The forbidden character is a space.
+In short, an object is considered the key-value interface with its related metadata.
+
+## Key
+Key are considered the unique ID of a value and are interpreted as any ASCII string with a maximum length of 255. The forbidden character is a space.
 
 ## Data types
 Rapto works with three fundamental data types: `integer`, `decimal`, and `string`. <ins>They are restricted for efficiency, generalization, and minimalist reasons.</ins>
